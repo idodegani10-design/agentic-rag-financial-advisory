@@ -1,0 +1,61 @@
+# ════════════════════════════════════════════════════════════════════════════
+#  Agentic RAG for Financial Advisory — single source of truth for all knobs.
+#  Loaded by config.py. CLI flags (e.g. --profile, --max-workers) override these.
+# ════════════════════════════════════════════════════════════════════════════
+
+models:
+  # Same generator + temperature across all 5 configs => fair ablation.
+  generator: claude-haiku-4-5
+  # Judge is a stronger + different model than the generator to avoid
+  # self-reinforcement bias (see spec §4.2.5). Fixed across all configs.
+  judge: claude-sonnet-4-6
+  router: claude-haiku-4-5
+  # Model used to synthesise the test-query pool (one-time, offline).
+  query_gen: claude-sonnet-4-6
+  temperature:
+    generator: 0.3
+    judge: 0.0
+    router: 0.0
+    query_gen: 0.8
+  max_tokens:
+    generator: 1200
+    judge: 900
+    router: 700
+    query_gen: 4000
+
+thresholds:
+  judge_pass: 6.0              # overall >= this => PASS
+  max_requery_attempts: 2      # config 5: re-route + re-retrieve on failure
+  max_regeneration_attempts: 2 # config 3/4: re-generate with SAME context on failure
+
+retrieval:
+  news_provider: tavily        # tavily | duckduckgo (auto-fallback to ddg on failure)
+  news_max_results: 4
+  market_enabled: true
+  vector_top_k: 4              # naive-RAG retrieved chunks (configs 1 & 3)
+  domain_top_k: 4              # curated KB passages per query (parity with naive)
+
+# ── Per-category sampling ────────────────────────────────────────────────────
+# The query pool always holds 50/category (200 total). A run uses these counts.
+# Pick a profile from the CLI with --profile <name>; override active_profile here.
+sampling:
+  active_profile: cheap
+  seed: 42                     # reproducible sampling from the pool
+  profiles:
+    cheap:    { market_data: 5,  advice: 5,  regulatory: 5,  composite: 5  }   #  20
+    balanced: { market_data: 30, advice: 30, regulatory: 30, composite: 30 }   # 120
+    full:     { market_data: 50, advice: 50, regulatory: 50, composite: 50 }   # 200
+
+run:
+  configs: [naive, router, judge, full, requery]   # which of the 5 to run
+  max_workers: 4               # ThreadPool concurrency (lower => fewer 429s on the judge model)
+  use_cache: true              # disk-cache LLM + retrieval calls (resumable, cheap reruns)
+
+paths:
+  data_dir: data
+  output_dir: output
+  domain_knowledge: data/domain_knowledge
+  corpus: data/corpus
+  chroma: data/chroma
+  cache: data/cache
+  test_queries: data/test_queries.json

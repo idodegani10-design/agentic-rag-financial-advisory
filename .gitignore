@@ -1,0 +1,38 @@
+# Secrets / local
+.env
+
+# Internal working notes (not part of the deliverable)
+CLAUDE.md
+context/
+.claude/
+
+# Report-building code + intermediate report PDFs.
+# The final report is shipped as final_report.pdf in the repo root.
+report/
+Agentic_RAG_Report.pdf
+
+# Query-generation script (the generated query set itself is kept,
+# as data/test_queries.json, as the evaluation benchmark).
+evaluation/generate_queries.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated caches / heavy artifacts (reproducible from code)
+data/cache/
+data/chroma/
+
+# Pipeline output runs (kept locally; not committed)
+output/
+
+# Stray local assets
+Reichman-logo-light.png
+2025_Project*
+
+# OS
+.DS_Store

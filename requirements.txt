@@ -1,0 +1,26 @@
+# ── Core LLM ────────────────────────────────────────────────────────────────
+anthropic>=0.49           # generator / judge / router (Claude)
+
+# ── Retrieval sources ───────────────────────────────────────────────────────
+yfinance>=0.2.40          # live market data (free, no key)
+tavily-python>=0.5        # financial news web search (free tier key)
+ddgs>=6.0                 # DuckDuckGo news fallback (no key)
+chromadb>=0.5             # naive-RAG vector store (built-in ONNX MiniLM embedder)
+
+# ── Evaluation & analysis ───────────────────────────────────────────────────
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11               # paired t-test, Wilcoxon
+matplotlib>=3.8
+seaborn>=0.13
+
+# ── Report / demo ───────────────────────────────────────────────────────────
+jinja2>=3.1              # HTML report templating
+playwright>=1.40          # HTML -> PDF (chromium); run `playwright install chromium`
+streamlit>=1.30           # interactive demo
+
+# ── Utilities ───────────────────────────────────────────────────────────────
+pydantic>=2.5             # structured LLM outputs + data models
+python-dotenv>=1.0        # load .env
+pyyaml>=6.0               # config.yaml
+tqdm>=4.66                # progress bars

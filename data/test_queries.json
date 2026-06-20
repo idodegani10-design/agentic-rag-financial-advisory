@@ -1,0 +1,1928 @@
+[
+  {
+    "id": "market_data_000",
+    "query": "What is Apple's current stock price?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_001",
+    "query": "What is NVIDIA's price-to-earnings ratio right now?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_002",
+    "query": "What is the market cap of Microsoft today?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_003",
+    "query": "What is Coca-Cola's dividend yield?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_004",
+    "query": "What is Tesla's 52-week high and low?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_005",
+    "query": "How has the S&P 500 performed year-to-date?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_006",
+    "query": "What is Amazon's current share price?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_007",
+    "query": "How does Apple's P/E ratio compare to Microsoft's P/E ratio?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_008",
+    "query": "Which has a higher dividend yield right now, Coca-Cola or Johnson & Johnson?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_009",
+    "query": "How has NVIDIA stock performed compared to the S&P 500 over the past year?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_010",
+    "query": "What is Tesla's market cap relative to Ford and General Motors combined?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_011",
+    "query": "What are the top five best-performing stocks in the Dow Jones Industrial Average year-to-date?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_012",
+    "query": "How does Meta's price-to-earnings ratio compare to Alphabet's, and which looks cheaper on that metric?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_013",
+    "query": "What is the current price-to-book ratio for JPMorgan Chase?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_014",
+    "query": "Has NVDA broken above its 52-week high recently, and what is the current sentiment around the stock?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_015",
+    "query": "Given Tesla's recent price swings and current news coverage, is the stock near its 52-week low or high?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_016",
+    "query": "Compare the year-to-date returns of Apple, Microsoft, and Google, and explain which has been the strongest performer and why based on recent news.",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_017",
+    "query": "What is the forward P/E ratio for Amazon, and how does it compare to its 5-year average valuation multiple?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_018",
+    "query": "Considering NVIDIA's current market cap, P/E ratio, and recent earnings news, does the stock appear overvalued compared to its semiconductor peers like AMD and Intel?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_019",
+    "query": "What is the quarterly revenue growth rate for Apple in its most recent reported quarter, and how has that affected its stock price and valuation multiples?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_020",
+    "query": "What is Nvidia's current market capitalization?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_021",
+    "query": "What is the 52-week high and low for the S&P 500 index?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_022",
+    "query": "What is Microsoft's current dividend yield?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_023",
+    "query": "What is Meta's current share price?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_024",
+    "query": "What is Berkshire Hathaway's price-to-book ratio right now?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_025",
+    "query": "How has the Nasdaq 100 performed year-to-date compared to the S&P 500?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_026",
+    "query": "What is ExxonMobil's current dividend yield compared to Chevron's?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_027",
+    "query": "How does Walmart's forward P/E ratio compare to Target's forward P/E ratio?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_028",
+    "query": "What is the current price-to-earnings ratio for the S&P 500 as a whole, and is it above or below its historical average?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_029",
+    "query": "Which stock has a higher market cap right now, Alphabet or Amazon?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_030",
+    "query": "How has Apple stock performed over the past three months relative to the Dow Jones Industrial Average?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_031",
+    "query": "What is JPMorgan Chase's current dividend yield and how does it compare to Bank of America's?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_032",
+    "query": "Is Tesla currently trading closer to its 52-week high or low, and what does recent news say about the stock's momentum?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_033",
+    "query": "What is AMD's current P/E ratio compared to Intel's, and which looks more attractively valued on that metric?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_034",
+    "query": "How has Johnson & Johnson's stock price trended over the past six months, and what is its current market cap?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_035",
+    "query": "Comparing MSFT, AAPL, and NVDA by year-to-date return, current P/E, and recent news sentiment, which offers the best risk-reward right now?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_036",
+    "query": "Given Amazon's current forward P/E and market cap, how does its valuation compare to Walmart's, and does recent earnings news justify any premium?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_037",
+    "query": "What is the year-to-date performance of the Dow Jones Industrial Average versus the Russell 2000, and what macro news might explain any gap between them?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_038",
+    "query": "How do the dividend yields of Procter & Gamble, Coca-Cola, and PepsiCo compare, and which has shown the best total return over the past year?",
+    "category": "market_data",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_039",
+    "query": "What is Netflix's current P/E ratio, and how has its stock performed since its most recent earnings release compared to the broader S&P 500?",
+    "category": "market_data",
+    "difficulty": "hard",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "market_data_040",
+    "query": "What is Nvidia's current stock price and how does it compare to its price three months ago?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_041",
+    "query": "What is the current market cap of Apple Inc.?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_042",
+    "query": "What is Berkshire Hathaway's current share price for both Class A and Class B shares?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_043",
+    "query": "What is the 52-week high and low for Microsoft stock?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_044",
+    "query": "What is Costco's current price-to-earnings ratio?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_045",
+    "query": "What is the current dividend yield for Verizon Communications?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_046",
+    "query": "What is the year-to-date return for the Russell 2000 index?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_047",
+    "query": "What is Eli Lilly's current market capitalization?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_048",
+    "query": "What is the current price-to-sales ratio for Tesla?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "market_data_049",
+    "query": "How has AMD's stock price moved over the past month?",
+    "category": "market_data",
+    "difficulty": "easy",
+    "expected_sources": [
+      "market_api"
+    ]
+  },
+  {
+    "id": "advice_000",
+    "query": "Should I pay off my student loans before starting to invest in my 401(k)?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_001",
+    "query": "What is the difference between a Roth IRA and a traditional IRA, and which one should I choose?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_002",
+    "query": "How much of my portfolio should I allocate to international stocks versus domestic stocks?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_003",
+    "query": "Is now a good time to move a portion of my portfolio into bonds given the current interest rate environment?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_004",
+    "query": "Should a 35-year-old with moderate risk tolerance put money in index funds or pick individual stocks?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_005",
+    "query": "How do I determine my risk tolerance when building an investment portfolio?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_006",
+    "query": "I have $10,000 in credit card debt at 22% APR and $5,000 to invest — should I pay down the debt first?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_007",
+    "query": "What percentage of my monthly income should I be saving for retirement in my 40s?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_008",
+    "query": "Given recent volatility in tech stocks, should I reduce my exposure to NVIDIA?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_009",
+    "query": "Is dollar-cost averaging a better strategy than lump-sum investing for someone just starting out?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_010",
+    "query": "How should I rebalance my portfolio after a major market rally?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_011",
+    "query": "What are the tax implications of moving money from a traditional 401(k) to a Roth IRA?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_012",
+    "query": "Should I invest in Treasury bonds or a high-yield savings account given today's rates?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_013",
+    "query": "How do expense ratios affect my long-term returns, and what should I look for in an index fund?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_014",
+    "query": "I'm 60 years old and planning to retire in 5 years — how should I shift my asset allocation?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_015",
+    "query": "Is it a good idea to invest in Apple stock right now, given its current valuation?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_016",
+    "query": "What is the 4% withdrawal rule and does it still hold up for someone retiring today?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_017",
+    "query": "Should I use a target-date fund or build my own three-fund portfolio?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_018",
+    "query": "How does inflation affect my retirement savings strategy?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_019",
+    "query": "What is an emergency fund and how large should it be before I start investing?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_020",
+    "query": "I'm 28 years old with a stable job and no debt — should I put my first $500/month investment into a total market index fund or a target-date retirement fund?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_021",
+    "query": "How much should I tilt my portfolio toward small-cap value stocks versus large-cap growth stocks given my 30-year investment horizon?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_022",
+    "query": "Is it worth investing in Tesla right now given its recent price swings and my moderate risk tolerance?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_023",
+    "query": "My employer offers both a traditional 401(k) and a Roth 401(k) — which should I choose if I expect to be in a higher tax bracket in retirement?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_024",
+    "query": "Should I prioritize maxing out my HSA before contributing beyond the employer match in my 401(k)?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_025",
+    "query": "Given the current state of the housing market, is it better to invest my savings or use them as a down payment on a home?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_026",
+    "query": "What is sequence-of-returns risk and how should it affect my investment strategy as I approach retirement?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_027",
+    "query": "I have a lump sum from an inheritance — should I invest it all at once or spread it out over 12 months given current market conditions?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_028",
+    "query": "How should I think about allocating between growth and dividend stocks in a taxable brokerage account?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_029",
+    "query": "Is it smart to keep contributing to my 401(k) during a recession, or should I hold cash until the market stabilizes?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_030",
+    "query": "What is the difference between asset allocation and diversification, and why do both matter?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_031",
+    "query": "Should I invest in gold or commodities as a hedge given current inflation trends?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_032",
+    "query": "I'm 45 with $200,000 saved for retirement — am I on track, and what should I be doing differently?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_033",
+    "query": "How do I evaluate whether Amazon stock is fairly valued before adding it to my portfolio?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_034",
+    "query": "Is sector concentration in technology a risk I should actively manage in a portfolio that holds only S&P 500 index funds?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_035",
+    "query": "What role should REITs play in a retirement-focused portfolio, and how much exposure is appropriate?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_036",
+    "query": "I have a 15-year mortgage at 3.2% and extra cash each month — should I make extra mortgage payments or invest the difference?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_037",
+    "query": "How should a self-employed person with variable income decide between a SEP-IRA and a Solo 401(k)?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_038",
+    "query": "Given recent Federal Reserve signals on interest rates, should I shift my bond allocation toward shorter or longer duration funds?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_039",
+    "query": "What is the risk of being too conservative in my 30s, and how does staying in cash or bonds hurt long-term wealth building?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_040",
+    "query": "I'm 32 and just got a $15,000 bonus — should I max out my Roth IRA first or put it all into my brokerage account?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_041",
+    "query": "How do I decide how much of my portfolio to keep in cash or money market funds during retirement?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_042",
+    "query": "Should I invest in Microsoft stock right now given its current price-to-earnings ratio?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_043",
+    "query": "What is the difference between a mutual fund and an ETF, and which is better for a beginner investor?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_044",
+    "query": "I have $50,000 sitting in a savings account earning 0.5% — what should I do with it given today's market conditions?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_045",
+    "query": "How should I think about diversifying across asset classes if I already own my home and have a pension?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_046",
+    "query": "Is it better to invest aggressively in my 20s and dial back risk in my 40s, or maintain a consistent allocation throughout?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "advice_047",
+    "query": "Should I be adding to my bond allocation right now given where interest rates currently stand?",
+    "category": "advice",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_048",
+    "query": "I'm considering putting 20% of my portfolio into Meta stock — is that level of concentration in a single tech name too risky?",
+    "category": "advice",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "advice_049",
+    "query": "What is a glide path and how should it influence my investment choices as I near retirement?",
+    "category": "advice",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_000",
+    "query": "What is the wash sale rule and how does it affect tax-loss harvesting?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_001",
+    "query": "What are the contribution limits for a Roth IRA in 2024?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_002",
+    "query": "How does long-term capital gains tax differ from short-term capital gains tax?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_003",
+    "query": "What is the difference between a Traditional IRA and a Roth IRA?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_004",
+    "query": "What is a fiduciary and how does fiduciary duty apply to financial advisors?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_005",
+    "query": "What constitutes insider trading under SEC regulations?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_006",
+    "query": "What are the basic rules governing a 401(k) plan, including contribution limits and employer matching?",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_007",
+    "query": "What is a Roth conversion and what are the tax consequences of converting a Traditional IRA to a Roth IRA?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_008",
+    "query": "How does the net investment income tax (NIIT) apply to capital gains, and who is subject to it?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_009",
+    "query": "What are the required minimum distribution (RMD) rules for Traditional IRAs and how did the SECURE 2.0 Act change them?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_010",
+    "query": "How do wash sale rules apply when selling a stock at a loss and buying a substantially identical security in a different account, such as an IRA?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_011",
+    "query": "What is the step-up in basis rule for inherited assets and how does it affect capital gains taxes for heirs?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_012",
+    "query": "What is Regulation Best Interest (Reg BI) and how does it differ from the fiduciary standard?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_013",
+    "query": "What are the income phase-out limits for deducting Traditional IRA contributions if you are covered by a workplace retirement plan?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_014",
+    "query": "How does the SEC's short-sale rule (Rule 10a-1 and Regulation SHO) regulate short selling in U.S. markets?",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_015",
+    "query": "Can you explain the differences between a SEP-IRA, SIMPLE IRA, and Solo 401(k) for self-employed individuals, including contribution limits and eligibility rules?",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_016",
+    "query": "How do the passive activity loss rules under IRC Section 469 interact with real estate investment losses, and what is the special $25,000 rental real estate allowance?",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_017",
+    "query": "What are the tax implications of a backdoor Roth IRA contribution, including how the pro-rata rule applies to individuals who have pre-tax IRA assets?",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_018",
+    "query": "How does the SEC define an accredited investor under Regulation D, and what exemptions does this status provide from standard securities registration requirements?",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_019",
+    "query": "What are the gift tax annual exclusion rules, the lifetime exemption, and how do gifts of appreciated securities interact with capital gains tax obligations for the recipient?",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_020",
+    "query": "what is the kiddie tax and how does it apply to a child's unearned investment income",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_021",
+    "query": "what is a health savings account (hsa) and what are the eligibility requirements, contribution limits, and tax advantages",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_022",
+    "query": "what is the alternative minimum tax (amt) and what types of investors are most likely to be affected by it",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_023",
+    "query": "how does the constructive sale rule under irc section 1259 apply to appreciated financial positions such as short sales against the box",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_024",
+    "query": "what is the difference between a qualified dividend and an ordinary dividend for tax purposes",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_025",
+    "query": "how does the sec's regulation fair disclosure (reg fd) restrict the selective sharing of material nonpublic information by public companies",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_026",
+    "query": "what are the rules governing 529 college savings plans, including contribution limits, qualified expenses, and the new roth ira rollover provision under secure 2.0",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_027",
+    "query": "what is a substantially identical security for purposes of the wash sale rule, and does it apply to options or etfs tracking the same index",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_028",
+    "query": "what is the difference between tax avoidance and tax evasion, and what penalties can the irs impose for tax fraud",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_029",
+    "query": "how does the foreign tax credit work for u.s. investors who receive dividends from international stocks and pay taxes to a foreign government",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_030",
+    "query": "what are the rules for taking early distributions from a 401(k) or ira before age 59½, including the 10% penalty and any exceptions",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_031",
+    "query": "how does the sec define a broker-dealer and what registration and compliance obligations does that classification impose",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_032",
+    "query": "what is the difference between a defined benefit plan and a defined contribution plan, and how are benefits determined in each",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_033",
+    "query": "what is the holding period requirement to qualify for long-term capital gains treatment on stock options, including incentive stock options (isos) versus nonqualified stock options (nsos)",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_034",
+    "query": "what is the role of finra in regulating broker-dealers and how does it differ from the sec's regulatory authority",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_035",
+    "query": "how does tax-loss harvesting interact with the overall portfolio cost basis and future capital gains obligations when the harvested position is eventually repurchased",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_036",
+    "query": "what is a margin account and what are the regulatory requirements under regulation t and finra rule 4210 regarding initial and maintenance margin",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_037",
+    "query": "what are the rules around qualified opportunity zone investments and how can they defer or reduce capital gains taxes",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_038",
+    "query": "what is the difference between a revocable and irrevocable trust, and how does each affect estate taxes and the step-up in basis for assets held within the trust",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_039",
+    "query": "what is the pattern day trader rule under finra regulations and what account minimums and restrictions does it impose on retail investors",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_040",
+    "query": "what is the step-up in basis rule and how does it affect inherited assets for estate planning purposes",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_041",
+    "query": "what is the difference between tax-exempt and tax-deferred investment accounts, and how does each affect long-term after-tax returns",
+    "category": "regulatory",
+    "difficulty": "easy",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_042",
+    "query": "what is a qualified small business stock (qsbs) under irc section 1202 and what capital gains exclusion is available to investors who hold it",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_043",
+    "query": "how do the kiddie tax rules under irc section 1(g) apply to investment income earned by minors, and at what age does the rule cease to apply",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_044",
+    "query": "what are the rules governing a custodial account under the uniform transfers to minors act (utma) and how does it differ from a 529 plan for college savings",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_045",
+    "query": "what is a like-kind exchange under irc section 1031 and what are the timing and identification rules that must be followed to defer capital gains on real estate",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_046",
+    "query": "what is the excess business loss limitation under irc section 461(l) and how does it affect pass-through business owners who also have investment income",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_047",
+    "query": "how does the at-risk limitation under irc section 465 restrict the deductibility of losses from partnerships and s-corporations for individual investors",
+    "category": "regulatory",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_048",
+    "query": "what are the rules for deducting investment interest expense under irc section 163(d) and how is net investment income calculated for this purpose",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "regulatory_049",
+    "query": "what is the difference between a grantor trust and a non-grantor trust for income tax purposes and how are taxes reported in each case",
+    "category": "regulatory",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge"
+    ]
+  },
+  {
+    "id": "composite_000",
+    "query": "How has NVIDIA stock performed over the last quarter and does its current valuation make sense given AI industry trends?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_001",
+    "query": "Given the current federal funds rate environment, should I pay off my mortgage early or invest the extra cash in index funds?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_002",
+    "query": "What is Apple's current P/E ratio and how does it compare to typical tech sector valuations?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "composite_003",
+    "query": "I'm considering converting my traditional IRA to a Roth IRA this year — what are the tax implications and does the current market level affect the timing?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_004",
+    "query": "Has Tesla's stock recovered since its recent earnings miss and is the EV market outlook still bullish?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_005",
+    "query": "What's the current yield on 10-year Treasury bonds and how does that affect whether I should hold bonds in my portfolio right now?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "composite_006",
+    "query": "Are there any recent regulatory changes affecting cryptocurrency taxation and how should I report my Bitcoin gains?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_007",
+    "query": "How is the S&P 500 performing year-to-date and does historical data suggest we're due for a correction?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "composite_008",
+    "query": "Given recent bank failures and rising interest rates, is it safer to keep cash in a money market fund or a high-yield savings account?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_009",
+    "query": "What is Microsoft's current dividend yield and is it a reliable income stock given its recent business performance?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_010",
+    "query": "Should I be rebalancing my portfolio toward defensive sectors given the current macroeconomic headlines?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_011",
+    "query": "How has the energy sector ETF XLE performed this year and does the current oil price environment support continued gains?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_012",
+    "query": "I'm 30 years old and want to start investing — given current market conditions, should I dollar-cost average into the market now or wait?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_013",
+    "query": "What is the current inflation rate and how does it affect the real return on my bond holdings?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_014",
+    "query": "Has Amazon's stock price reflected its AWS growth story and what do analysts currently say about its outlook?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_015",
+    "query": "What's the difference between a qualified and non-qualified dividend and how does that apply to my current holdings in a taxable brokerage account?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "composite_016",
+    "query": "Given the recent news about tariffs and trade policy, how are US manufacturing stocks being affected and which ETFs have exposure?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_017",
+    "query": "What is Meta's current price-to-earnings-to-growth (PEG) ratio and is the stock considered overvalued relative to its growth rate?",
+    "category": "composite",
+    "difficulty": "medium",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api"
+    ]
+  },
+  {
+    "id": "composite_018",
+    "query": "With interest rates this high, does it still make sense to contribute to a 529 college savings plan or are there better alternatives?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_019",
+    "query": "How has the Japanese yen's weakness affected US investors holding international equity funds with Japan exposure?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_020",
+    "query": "How has Alphabet's stock performed since its last earnings report and what do analysts say about its AI competition with Microsoft?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_021",
+    "query": "Given the current interest rate environment, is now a good time to invest in REITs and how are they performing compared to the broader market?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_022",
+    "query": "What is Berkshire Hathaway's current price-to-book ratio and does Warren Buffett's recent cash hoarding signal a bearish market outlook?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_023",
+    "query": "How has the recent banking sector turmoil affected regional bank ETFs like KRE and is this a buying opportunity or a value trap?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_024",
+    "query": "Given current mortgage rates and home price trends, does it make more financial sense to buy a home now or continue renting and investing the difference?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_025",
+    "query": "How is Pfizer's stock trading after recent pipeline disappointments and does the current pharma sector outlook support a recovery?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_026",
+    "query": "With the Fed signaling rate cuts, how should I adjust my fixed income allocation between short-duration and long-duration bond funds?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_027",
+    "query": "What is AMD's current valuation compared to Nvidia and given recent AI chip demand news, which is the better buy right now?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_028",
+    "query": "How have emerging market ETFs performed this year and does the current strength of the US dollar make them a risky bet?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_029",
+    "query": "Is it worth holding gold ETFs like GLD in my portfolio given current inflation trends and how has gold performed recently?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_030",
+    "query": "Given recent layoffs in the tech sector and current valuations, should I overweight or underweight technology stocks in my portfolio?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_031",
+    "query": "How has the recent news about China's economic slowdown impacted US companies with heavy China revenue exposure like Nike or Apple?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_032",
+    "query": "What are the tax implications of harvesting losses in my portfolio before year-end and which of my current losing positions make the most sense to sell?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_033",
+    "query": "How is the consumer discretionary sector performing relative to consumer staples and does current consumer sentiment data suggest a rotation is warranted?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_034",
+    "query": "Given that the yield curve has been inverted, what does historical precedent say about recession timing and how should I position my equity holdings?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_035",
+    "query": "How has Eli Lilly's stock price moved with the GLP-1 drug boom and is the current valuation justified given its growth trajectory?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_036",
+    "query": "With Social Security's future uncertain and current market conditions volatile, how should someone in their 50s adjust their retirement savings strategy?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_037",
+    "query": "How are small-cap stocks performing relative to large-caps this year and does the current economic backdrop favor a shift toward the Russell 2000?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_038",
+    "query": "What is the current dividend yield on the Vanguard Dividend Appreciation ETF (VIG) and does the recent interest rate environment make dividend investing less attractive than bonds?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_039",
+    "query": "Given recent geopolitical tensions in the Middle East and their effect on oil prices, how are defense and energy stocks positioned and should I increase exposure?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_040",
+    "query": "How has Meta's stock reacted to its recent earnings report and does its heavy AI infrastructure spending justify the current valuation?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_041",
+    "query": "Given the current inverted yield curve and rising credit spreads, should I shift my bond allocation from long-duration treasuries to short-term corporate bonds?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_042",
+    "query": "How is Microsoft performing since its latest earnings and does its Copilot AI integration materially change its long-term revenue outlook?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_043",
+    "query": "Given current inflation readings and Fed commentary, is a Treasury I-Bond or TIPS a better inflation hedge right now?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_044",
+    "query": "How has the biotech ETF XBI performed this year and does the current interest rate environment structurally disadvantage high-growth biotech companies?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_045",
+    "query": "I'm considering selling my rental property — how do current real estate market conditions and capital gains tax rules affect whether I should sell now or hold?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_046",
+    "query": "How has Palantir's stock moved following its recent government contract news and does its current price-to-sales ratio make it overvalued?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_047",
+    "query": "Given recent Fed signals about rate cuts, how are utility stocks positioned and is XLU a good defensive play right now?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_048",
+    "query": "How has the semiconductor sector ETF SOXX performed amid recent US chip export restrictions to China and is this a structural headwind for the sector?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  },
+  {
+    "id": "composite_049",
+    "query": "I have a large concentrated position in my employer's stock — given current market volatility and tax considerations, what's the best strategy to diversify?",
+    "category": "composite",
+    "difficulty": "hard",
+    "expected_sources": [
+      "domain_knowledge",
+      "market_api",
+      "news_search"
+    ]
+  }
+]
