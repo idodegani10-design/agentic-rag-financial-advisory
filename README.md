@@ -1,7 +1,7 @@
 # Agentic RAG for Financial Advisory — An Ablation Study of Intelligent Routing and Self-Correction
 
 > **M.Sc. Machine Learning & Data Science — final project, Reichman University**
-> **Author:** Ido Degani · **Mentor:** Alon Oring · **Academic Instructor:** Dr. Ishai Rosenberg
+> **Author:** Ido Degani · **Academic Instructor:** Alon Oring
 
 This repository contains the full implementation, data, and write-up of my M.Sc. final project: an
 **agentic Retrieval-Augmented Generation (RAG)** system for financial-advisory questions, together
